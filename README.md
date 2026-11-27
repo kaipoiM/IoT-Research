@@ -40,7 +40,7 @@ All devices are researcher-owned. All testing is conducted on an isolated/contro
 
 | Device | S1 | S2 | S3 |
 |--------|----|----|----|
-| Aqara G100 camera | ✅ complete | ⏳ pending | ⏳ pending |
+| Aqara G100 camera | ✅ | ✅ | ✅ |
 | LG smart TV | ⏳ | ⏳ | ⏳ |
 | KUCACCI lock | ⏳ | ⏳ | ⏳ |
 
